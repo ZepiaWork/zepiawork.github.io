@@ -49,6 +49,10 @@ const routes = [
     name: 'qr-code-generator',
     component: () => import('../views/QrCodeGenerator.vue'),
     meta: { titleKey: 'qr_code_generator' }
+  },
+  {
+    path: '/:pathMatch(.*)*',
+    redirect: '/'
   }
 ]
 
