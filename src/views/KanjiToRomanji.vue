@@ -149,7 +149,7 @@ import { ref, computed, onMounted } from 'vue'
 import { useI18n } from 'vue-i18n'
 import PageHeader from "@/components/Core/PageHeader.vue"
 import Kuroshiro from 'kuroshiro'
-import KuromojiAnalyzer from 'kuroshiro-analyzer-kuromoji'
+import KuromojiAnalyzer from '@/utils/kuromojiAnalyzer'
 
 const { t } = useI18n()
 
