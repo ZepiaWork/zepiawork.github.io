@@ -8,7 +8,7 @@
                 lg="8"
             >
                 <v-card class="elevation-3 rounded-xl overflow-hidden">
-                    <v-card-title class="text-h5 text-md-h4 text-center py-6 font-weight-bold">
+                    <v-card-title class="text-headline-medium text-md-headline-large text-center py-6 font-weight-bold">
                         {{ t('percentage_calculator_title') }}
                     </v-card-title>
 
@@ -31,7 +31,7 @@
                             <!-- Basic Percentage: X is what percent of Y? -->
                             <v-tabs-window-item value="basic">
                                 <v-card variant="outlined" class="pa-4 rounded-lg">
-                                    <v-card-subtitle class="text-h6 font-weight-bold mb-4 px-0">
+                                    <v-card-subtitle class="text-title-large font-weight-bold mb-4 px-0">
                                         {{ t('what_percent_is_x_of_y') }}
                                     </v-card-subtitle>
                                     <v-row>
@@ -71,7 +71,7 @@
 
                                     <!-- Visual Proportion Bar -->
                                     <div v-if="basic.total > 0" class="mt-4">
-                                        <div class="d-flex justify-space-between text-caption font-weight-bold mb-1">
+                                        <div class="d-flex justify-space-between text-body-small font-weight-bold mb-1">
                                             <span>{{ t('visual_comparison') }}</span>
                                             <span>{{ basicResult }}%</span>
                                         </div>
@@ -88,7 +88,7 @@
                             <!-- Percentage Increase -->
                             <v-tabs-window-item value="increase">
                                 <v-card variant="outlined" class="pa-4 rounded-lg">
-                                    <v-card-subtitle class="text-h6 font-weight-bold mb-4 px-0">
+                                    <v-card-subtitle class="text-title-large font-weight-bold mb-4 px-0">
                                         {{ t('add_x_percent_to_number') }}
                                     </v-card-subtitle>
 
@@ -129,7 +129,7 @@
 
                                     <!-- Presets -->
                                     <div class="mt-2">
-                                        <span class="text-caption font-weight-bold mr-2 text-medium-emphasis">{{ t('presets') }}:</span>
+                                        <span class="text-body-small font-weight-bold mr-2 text-medium-emphasis">{{ t('presets') }}:</span>
                                         <v-chip
                                             v-for="p in [5, 7, 10, 15, 20, 25]"
                                             :key="p"
@@ -147,7 +147,7 @@
                             <!-- Percentage Decrease -->
                             <v-tabs-window-item value="decrease">
                                 <v-card variant="outlined" class="pa-4 rounded-lg">
-                                    <v-card-subtitle class="text-h6 font-weight-bold mb-4 px-0">
+                                    <v-card-subtitle class="text-title-large font-weight-bold mb-4 px-0">
                                         {{ t('subtract_x_percent_from_number') }}
                                     </v-card-subtitle>
 
@@ -188,7 +188,7 @@
 
                                     <!-- Presets -->
                                     <div class="mt-2">
-                                        <span class="text-caption font-weight-bold mr-2 text-medium-emphasis">{{ t('presets') }}:</span>
+                                        <span class="text-body-small font-weight-bold mr-2 text-medium-emphasis">{{ t('presets') }}:</span>
                                         <v-chip
                                             v-for="p in [5, 10, 15, 20, 30, 50]"
                                             :key="p"
@@ -206,7 +206,7 @@
                             <!-- Percentage Of -->
                             <v-tabs-window-item value="of">
                                 <v-card variant="outlined" class="pa-4 rounded-lg">
-                                    <v-card-subtitle class="text-h6 font-weight-bold mb-4 px-0">
+                                    <v-card-subtitle class="text-title-large font-weight-bold mb-4 px-0">
                                         {{ t('what_is_x_percent_of_y') }}
                                     </v-card-subtitle>
 
@@ -250,7 +250,7 @@
                             <!-- Percentage Change -->
                             <v-tabs-window-item value="change">
                                 <v-card variant="outlined" class="pa-4 rounded-lg">
-                                    <v-card-subtitle class="text-h6 font-weight-bold mb-4 px-0">
+                                    <v-card-subtitle class="text-title-large font-weight-bold mb-4 px-0">
                                         {{ t('percentage_change_from_x_to_y') }}
                                     </v-card-subtitle>
 

@@ -8,7 +8,7 @@
             rounded="lg"
         >
             <v-icon icon="mdi-toolbox-outline" color="primary" size="28" class="mr-2" />
-            <span class="text-subtitle-1 text-md-h6 font-weight-bold text-primary brand-text">
+            <span class="text-title-medium text-md-title-large font-weight-bold text-primary brand-text">
                 {{ $t('app_title') }}
             </span>
         </v-btn>
@@ -42,7 +42,7 @@
                         class="text-none px-2"
                     >
                         <span class="mr-1">{{ currentLanguageFlag }}</span>
-                        <span class="d-none d-sm-inline text-caption font-weight-bold">{{ currentLanguageCode.toUpperCase() }}</span>
+                        <span class="d-none d-sm-inline text-body-small font-weight-bold">{{ currentLanguageCode.toUpperCase() }}</span>
                         <v-icon icon="mdi-menu-down" size="small" />
                     </v-btn>
                 </template>
@@ -54,9 +54,9 @@
                         @click="setLanguage(item.code)"
                     >
                         <template #prepend>
-                            <span class="text-body-1 mr-2">{{ item.flag }}</span>
+                            <span class="text-body-large mr-2">{{ item.flag }}</span>
                         </template>
-                        <v-list-item-title class="text-caption font-weight-medium">
+                        <v-list-item-title class="text-body-small font-weight-medium">
                             {{ item.name }}
                         </v-list-item-title>
                     </v-list-item>
@@ -87,7 +87,7 @@
                                 :style="{ backgroundColor: item.color }"
                             />
                         </template>
-                        <v-list-item-title class="text-caption">
+                        <v-list-item-title class="text-body-small">
                             {{ $t(item.value) }}
                         </v-list-item-title>
                     </v-list-item>
@@ -169,7 +169,7 @@ function setTheme(themeName: string) {
     z-index: 100;
 }
 .brand-btn:hover {
-    background-color: transparent !important;
+    background-color: transparent;
     opacity: 0.85;
 }
 .theme-mini-dot {

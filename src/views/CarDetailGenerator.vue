@@ -9,7 +9,7 @@
                 xl="8"
             >
                 <v-card class="elevation-3 rounded-xl overflow-hidden">
-                    <v-card-title class="text-h5 text-md-h4 text-center py-6 font-weight-bold">
+                    <v-card-title class="text-headline-medium text-md-headline-large text-center py-6 font-weight-bold">
                         {{ t('car_detail_generator_title') }}
                     </v-card-title>
 
@@ -19,7 +19,7 @@
                             <v-col cols="12" md="6">
                                 <v-card variant="outlined" class="pa-4 h-100 rounded-lg">
                                     <div class="d-flex justify-space-between align-center mb-3">
-                                        <v-card-subtitle class="text-subtitle-1 font-weight-bold px-0 mb-0">
+                                        <v-card-subtitle class="text-title-medium font-weight-bold px-0 mb-0">
                                             {{ t('chassis_number_title') }}
                                         </v-card-subtitle>
                                         <v-chip size="x-small" color="success" variant="tonal" class="font-weight-medium">
@@ -38,10 +38,10 @@
                                         item-value="value"
                                     >
                                         <template #item="{ props, item }">
-                                            <v-list-item v-bind="props" :title="t(item.raw.title)" />
+                                            <v-list-item v-bind="props" :title="t(item.title)" />
                                         </template>
                                         <template #selection="{ item }">
-                                            {{ t(item.raw.title) }}
+                                            {{ t(item.title) }}
                                         </template>
                                     </v-select>
 
@@ -92,7 +92,7 @@
                             <!-- Engine Number Section (Single) -->
                             <v-col cols="12" md="6">
                                 <v-card variant="outlined" class="pa-4 h-100 rounded-lg">
-                                    <v-card-subtitle class="text-subtitle-1 font-weight-bold px-0 mb-3">
+                                    <v-card-subtitle class="text-title-medium font-weight-bold px-0 mb-3">
                                         {{ t('engine_number_title') }}
                                     </v-card-subtitle>
 
@@ -107,10 +107,10 @@
                                         item-value="value"
                                     >
                                         <template #item="{ props, item }">
-                                            <v-list-item v-bind="props" :title="t(item.raw.title)" />
+                                            <v-list-item v-bind="props" :title="t(item.title)" />
                                         </template>
                                         <template #selection="{ item }">
-                                            {{ t(item.raw.title) }}
+                                            {{ t(item.title) }}
                                         </template>
                                     </v-select>
 
@@ -162,7 +162,7 @@
                             <v-col cols="12">
                                 <v-card variant="outlined" class="pa-4 rounded-lg mt-2">
                                     <div class="d-flex justify-space-between align-center mb-3 flex-wrap ga-2">
-                                        <v-card-subtitle class="text-subtitle-1 font-weight-bold px-0 mb-0">
+                                        <v-card-subtitle class="text-title-medium font-weight-bold px-0 mb-0">
                                             {{ t('generated_batch_title') }}
                                         </v-card-subtitle>
                                         <div v-if="batchRecords.length > 0">

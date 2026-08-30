@@ -4,7 +4,7 @@
         <v-row justify="center">
             <v-col cols="12" lg="11" xl="10">
                 <v-card class="elevation-3 rounded-xl overflow-hidden">
-                    <v-card-title class="text-h5 text-md-h4 text-center py-6 font-weight-bold">
+                    <v-card-title class="text-headline-medium text-md-headline-large text-center py-6 font-weight-bold">
                         {{ t('expense_overview') }}
                     </v-card-title>
 
@@ -145,8 +145,8 @@
                         <!-- Total Banner & Category Breakdown Chips -->
                         <div v-if="displayExpenses.length > 0" class="mb-4">
                             <div class="d-flex justify-space-between align-center pa-4 bg-primary text-white rounded-lg mb-3">
-                                <span class="text-subtitle-1 font-weight-bold">{{ t('total_expenses') }} ({{ t(viewType) }})</span>
-                                <span class="text-h5 font-weight-bold">{{ currency }} {{ formatAmount(totalAmount) }}</span>
+                                <span class="text-title-medium font-weight-bold">{{ t('total_expenses') }} ({{ t(viewType) }})</span>
+                                <span class="text-headline-small font-weight-bold">{{ currency }} {{ formatAmount(totalAmount) }}</span>
                             </div>
 
                             <!-- Category Filter Chips -->
@@ -187,7 +187,7 @@
                                             :color="getExpenseColor(expense.category, index)"
                                             class="ma-1 d-flex flex-column justify-center align-center text-center text-white position-relative rounded-lg expense-tile"
                                             :style="getExpenseStyle(expense.convertedAmount)"
-                                            :elevation="isHovering ? 8 : 2"
+                                            :elevation="isHovering ? 4 : 1"
                                         >
                                             <!-- Delete Button -->
                                             <v-btn
@@ -200,16 +200,16 @@
                                                 @click.stop="deleteExpense(expense.originalIndex)"
                                             />
 
-                                            <div class="text-caption font-weight-bold text-truncate w-100 px-2">
+                                            <div class="text-body-small font-weight-bold text-truncate w-100 px-2">
                                                 {{ expense.name }}
                                             </div>
-                                            <div class="text-body-2 font-weight-bold">
+                                            <div class="text-body-medium font-weight-bold">
                                                 {{ currency }} {{ formatAmount(expense.convertedAmount) }}
                                             </div>
-                                            <div class="text-caption opacity-80 font-weight-medium">
+                                            <div class="text-body-small opacity-80 font-weight-medium">
                                                 {{ t(getCategoryTitleKey(expense.category)) }}
                                             </div>
-                                            <div v-if="expense.type !== viewType" class="text-caption opacity-70">
+                                            <div v-if="expense.type !== viewType" class="text-body-small opacity-70">
                                                 ({{ t(expense.type) }})
                                             </div>
                                         </v-card>
@@ -219,7 +219,7 @@
 
                             <div v-else class="d-flex flex-column w-100 h-100 justify-center align-center py-12 text-medium-emphasis">
                                 <v-icon icon="mdi-chart-box-outline" size="48" class="mb-2 opacity-50" />
-                                <p class="text-body-1">{{ t('no_expenses_added') }}</p>
+                                <p class="text-body-large">{{ t('no_expenses_added') }}</p>
                             </div>
                         </v-sheet>
                     </v-card-text>
@@ -230,7 +230,7 @@
         <!-- Clear Confirmation Dialog -->
         <v-dialog v-model="confirmClearDialog" max-width="380">
             <v-card class="rounded-xl pa-2">
-                <v-card-title class="text-h6 font-weight-bold">{{ t('clear_all') }}</v-card-title>
+                <v-card-title class="text-title-large font-weight-bold">{{ t('clear_all') }}</v-card-title>
                 <v-card-text>{{ t('clear_confirm') }}</v-card-text>
                 <v-card-actions>
                     <v-spacer />

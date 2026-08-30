@@ -10,10 +10,10 @@
                 <v-card class="elevation-3 rounded-xl overflow-hidden">
                     <!-- Hero Header -->
                     <div class="hero-banner pa-6 pa-md-8 text-center text-white">
-                        <h1 class="text-h4 text-md-h3 font-weight-bold mb-2">
+                        <h1 class="text-headline-large text-md-display-small font-weight-bold mb-2">
                             {{ $t('available_tools') }}
                         </h1>
-                        <p class="text-subtitle-1 opacity-80 mb-6 mx-auto" style="max-width: 600px;">
+                        <p class="text-title-medium opacity-80 mb-6 mx-auto" style="max-width: 600px;">
                             {{ $t('app_title') }} &bull; Fast, offline-capable developer & everyday utilities
                         </p>
 
@@ -69,7 +69,7 @@
                                             <div class="icon-avatar mr-3 d-flex align-center justify-center rounded-lg bg-primary text-white">
                                                 <v-icon :icon="item.icon" size="24" />
                                             </div>
-                                            <h2 class="text-subtitle-1 font-weight-bold mb-0">
+                                            <h2 class="text-title-medium font-weight-bold mb-0">
                                                 {{ $t(item.name) }}
                                             </h2>
                                         </div>
@@ -77,7 +77,7 @@
                                             {{ $t(item.category) }}
                                         </v-chip>
                                     </div>
-                                    <p class="text-body-2 text-medium-emphasis mb-0 flex-grow-1">
+                                    <p class="text-body-medium text-medium-emphasis mb-0 flex-grow-1">
                                         {{ $t(item.descKey) }}
                                     </p>
                                 </v-card>
@@ -87,7 +87,7 @@
                         <!-- Empty Search State -->
                         <div v-else class="text-center py-10 text-medium-emphasis">
                             <v-icon icon="mdi-magnify-remove-outline" size="48" class="mb-2 opacity-60" />
-                            <p class="text-body-1">{{ $t('no_tools_found') }}</p>
+                            <p class="text-body-large">{{ $t('no_tools_found') }}</p>
                             <v-btn variant="text" color="primary" size="small" @click="searchQuery = ''; selectedCategory = 'all'">
                                 Reset Filters
                             </v-btn>

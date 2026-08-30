@@ -1,6 +1,6 @@
 # Zepia Playground
 
-Welcome to **Zepia Playground**—a multi-utility toolbox web application built using [Vue 3](https://vuejs.org/), [Vite](https://vitejs.dev/), and [Vuetify 3](https://vuetifyjs.com/). The project is built as a Single Page Application (SPA) optimized for deployment to [GitHub Pages](https://zepiawork.github.io/).
+Welcome to **Zepia Playground**—a multi-utility toolbox web application built using [Vue 3](https://vuejs.org/), [Vite](https://vitejs.dev/), and [Vuetify 4](https://vuetifyjs.com/). The project is built as a Single Page Application (SPA) optimized for deployment to [GitHub Pages](https://zepiawork.github.io/).
 
 ---
 
@@ -8,7 +8,7 @@ Welcome to **Zepia Playground**—a multi-utility toolbox web application built 
 
 *   **Framework & Bundler**: [Vue 3](https://vuejs.org/) + [Vite](https://vitejs.dev/) (Composition API, `<script setup>`)
 *   **Routing**: [Vue Router 4](https://router.vuejs.org/) (HTML5 history mode)
-*   **UI Library**: [Vuetify 3](https://vuetifyjs.com/) (with custom color palettes and Material Design Icons)
+*   **UI Library**: [Vuetify 4](https://vuetifyjs.com/) (Material Design 3, CSS Cascade Layers `@layer`, and Material Design Icons)
 *   **Localization (i18n)**: [Vue I18n 11](https://vue-i18n.intlify.dev/) (supports English, Thai, Japanese, and German)
 *   **Transliteration Engine**: [Kuroshiro](https://github.com/dodo/kuroshiro) & [Kuromoji Analyzer](https://github.com/takuyaa/kuromoji.js) (for Kanji-to-Romaji / Furigana translations)
 *   **QR Code Engine**: [qrcode](https://www.npmjs.com/package/qrcode) (high-resolution canvas & SVG export with custom logo overlay)

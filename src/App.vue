@@ -5,8 +5,8 @@
             <router-view />
         </v-main>
         <SettingsDialog />
-        <footer class="text-center py-3 text-caption text-medium-emphasis">
-            <span>{{ $t('app_title') }} &bull; v0.3</span>
+        <footer class="text-center py-3 text-body-small text-medium-emphasis">
+            <span>{{ $t('app_title') }} &bull; v0.4</span>
         </footer>
     </v-app>
 </template>

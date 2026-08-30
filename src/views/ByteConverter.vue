@@ -8,7 +8,7 @@
                 lg="8"
             >
                 <v-card class="pa-4 pa-md-6 elevation-3 rounded-xl overflow-hidden">
-                    <v-card-title class="text-h5 text-md-h4 text-center font-weight-bold mb-4">
+                    <v-card-title class="text-headline-medium text-md-headline-large text-center font-weight-bold mb-4">
                         {{ t('byte_converter_title') }}
                     </v-card-title>
 
@@ -32,7 +32,7 @@
                         <!-- From Section -->
                         <v-col cols="12" md="6">
                             <v-card variant="outlined" class="pa-4 rounded-lg">
-                                <v-card-subtitle class="text-subtitle-1 font-weight-bold mb-2 px-0">
+                                <v-card-subtitle class="text-title-medium font-weight-bold mb-2 px-0">
                                     {{ t('from') }}
                                 </v-card-subtitle>
 
@@ -57,10 +57,10 @@
                                     variant="outlined"
                                 >
                                     <template #item="{ props, item }">
-                                        <v-list-item v-bind="props" :title="t(item.raw.title)" />
+                                        <v-list-item v-bind="props" :title="t(item.title)" />
                                     </template>
                                     <template #selection="{ item }">
-                                        {{ t(item.raw.title) }}
+                                        {{ t(item.title) }}
                                     </template>
                                 </v-select>
                             </v-card>
@@ -69,7 +69,7 @@
                         <!-- To Section -->
                         <v-col cols="12" md="6">
                             <v-card variant="outlined" class="pa-4 rounded-lg">
-                                <v-card-subtitle class="text-subtitle-1 font-weight-bold mb-2 px-0">
+                                <v-card-subtitle class="text-title-medium font-weight-bold mb-2 px-0">
                                     {{ t('to') }}
                                 </v-card-subtitle>
 
@@ -94,10 +94,10 @@
                                     variant="outlined"
                                 >
                                     <template #item="{ props, item }">
-                                        <v-list-item v-bind="props" :title="t(item.raw.title)" />
+                                        <v-list-item v-bind="props" :title="t(item.title)" />
                                     </template>
                                     <template #selection="{ item }">
-                                        {{ t(item.raw.title) }}
+                                        {{ t(item.title) }}
                                     </template>
                                 </v-select>
                             </v-card>
@@ -107,7 +107,7 @@
                     <!-- Full conversion breakdown table -->
                     <v-divider class="my-6" />
 
-                    <h3 class="text-h6 font-weight-bold mb-4">
+                    <h3 class="text-title-large font-weight-bold mb-4">
                         {{ t('all_units_table') }}
                     </h3>
 

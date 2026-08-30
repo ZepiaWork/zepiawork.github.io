@@ -9,7 +9,7 @@
                 xl="7"
             >
                 <v-card class="elevation-3 rounded-xl overflow-hidden">
-                    <v-card-title class="text-h5 text-md-h4 text-center py-6 font-weight-bold">
+                    <v-card-title class="text-headline-medium text-md-headline-large text-center py-6 font-weight-bold">
                         {{ t('thai_id_generator_title') }}
                     </v-card-title>
 
@@ -38,7 +38,7 @@
 
                         <!-- Generation Options -->
                         <v-card variant="outlined" class="pa-4 mb-6 rounded-lg">
-                            <v-card-subtitle class="text-subtitle-1 font-weight-bold mb-3 px-0">
+                            <v-card-subtitle class="text-title-medium font-weight-bold mb-3 px-0">
                                 {{ t('generation_options') }}
                             </v-card-subtitle>
 
@@ -55,10 +55,10 @@
                                         item-value="value"
                                     >
                                         <template #item="{ props, item }">
-                                            <v-list-item v-bind="props" :title="item?.raw?.title ? t(item.raw.title) : ''" />
+                                            <v-list-item v-bind="props" :title="item?.title ? t(item.title) : ''" />
                                         </template>
                                         <template #selection="{ item }">
-                                            {{ item?.raw?.title ? t(item.raw.title) : '' }}
+                                            {{ item?.title ? t(item.title) : '' }}
                                         </template>
                                     </v-select>
                                 </v-col>
@@ -101,9 +101,9 @@
                         <!-- Generated IDs Display -->
                         <v-card variant="outlined" class="pa-4 mb-6 rounded-lg">
                             <div class="d-flex justify-space-between align-center mb-3 flex-wrap ga-2">
-                                <v-card-subtitle class="text-subtitle-1 font-weight-bold px-0 mb-0">
+                                <v-card-subtitle class="text-title-medium font-weight-bold px-0 mb-0">
                                     {{ t('generated_ids_title') }}
-                                    <span v-if="generatedIds.length > 0" class="text-caption font-weight-regular ml-2 text-medium-emphasis">
+                                    <span v-if="generatedIds.length > 0" class="text-body-small font-weight-regular ml-2 text-medium-emphasis">
                                         ({{ showAsPlainNumber ? t('plain_format') : t('formatted') }} - {{ generatedIds.length }} IDs)
                                     </span>
                                 </v-card-subtitle>
@@ -121,7 +121,7 @@
 
                             <div v-if="generatedIds.length === 0" class="text-center py-6 text-medium-emphasis">
                                 <v-icon icon="mdi-card-bulleted-off-outline" size="36" class="mb-2 opacity-50" />
-                                <p class="text-body-2">{{ t('no_ids_generated') }}</p>
+                                <p class="text-body-medium">{{ t('no_ids_generated') }}</p>
                             </div>
 
                             <div v-else>
@@ -165,7 +165,7 @@
 
                         <!-- Validation Section -->
                         <v-card variant="outlined" class="pa-4 rounded-lg">
-                            <v-card-subtitle class="text-subtitle-1 font-weight-bold mb-3 px-0">
+                            <v-card-subtitle class="text-title-medium font-weight-bold mb-3 px-0">
                                 {{ t('validate_title') }}
                             </v-card-subtitle>
 
@@ -190,7 +190,7 @@
                                 class="mb-0 rounded-lg"
                             >
                                 <div class="font-weight-bold">{{ validationResult.message }}</div>
-                                <div v-if="validationResult.isValid && validationResult.breakdown" class="text-caption mt-1">
+                                <div v-if="validationResult.isValid && validationResult.breakdown" class="text-body-small mt-1">
                                     {{ validationResult.breakdown }}
                                 </div>
                             </v-alert>
@@ -205,34 +205,34 @@
             <v-card class="rounded-xl pa-2">
                 <v-card-title class="d-flex align-center pt-3 px-4">
                     <v-icon color="primary" class="mr-2">mdi-school-outline</v-icon>
-                    <span class="text-h6 font-weight-bold">{{ t('id_anatomy_title') }}</span>
+                    <span class="text-title-large font-weight-bold">{{ t('id_anatomy_title') }}</span>
                     <v-spacer />
                     <v-btn icon="mdi-close" variant="text" density="compact" @click="guideDialog = false" />
                 </v-card-title>
 
                 <v-card-text class="px-4 py-3">
-                    <p class="text-body-2 mb-4">{{ t('id_anatomy_desc') }}</p>
+                    <p class="text-body-medium mb-4">{{ t('id_anatomy_desc') }}</p>
 
                     <v-list density="compact" class="rounded-lg border mb-3">
                         <v-list-item>
                             <template #prepend><v-icon color="primary" size="small" class="mr-2">mdi-numeric-1-circle</v-icon></template>
-                            <v-list-item-title class="text-caption font-weight-medium text-wrap">{{ t('id_seg_1') }}</v-list-item-title>
+                            <v-list-item-title class="text-body-small font-weight-medium text-wrap">{{ t('id_seg_1') }}</v-list-item-title>
                         </v-list-item>
                         <v-list-item>
                             <template #prepend><v-icon color="primary" size="small" class="mr-2">mdi-numeric-2-circle</v-icon></template>
-                            <v-list-item-title class="text-caption font-weight-medium text-wrap">{{ t('id_seg_2') }}</v-list-item-title>
+                            <v-list-item-title class="text-body-small font-weight-medium text-wrap">{{ t('id_seg_2') }}</v-list-item-title>
                         </v-list-item>
                         <v-list-item>
                             <template #prepend><v-icon color="primary" size="small" class="mr-2">mdi-numeric-3-circle</v-icon></template>
-                            <v-list-item-title class="text-caption font-weight-medium text-wrap">{{ t('id_seg_3') }}</v-list-item-title>
+                            <v-list-item-title class="text-body-small font-weight-medium text-wrap">{{ t('id_seg_3') }}</v-list-item-title>
                         </v-list-item>
                         <v-list-item>
                             <template #prepend><v-icon color="primary" size="small" class="mr-2">mdi-numeric-4-circle</v-icon></template>
-                            <v-list-item-title class="text-caption font-weight-medium text-wrap">{{ t('id_seg_4') }}</v-list-item-title>
+                            <v-list-item-title class="text-body-small font-weight-medium text-wrap">{{ t('id_seg_4') }}</v-list-item-title>
                         </v-list-item>
                         <v-list-item>
                             <template #prepend><v-icon color="primary" size="small" class="mr-2">mdi-numeric-5-circle</v-icon></template>
-                            <v-list-item-title class="text-caption font-weight-medium text-wrap">{{ t('id_seg_5') }}</v-list-item-title>
+                            <v-list-item-title class="text-body-small font-weight-medium text-wrap">{{ t('id_seg_5') }}</v-list-item-title>
                         </v-list-item>
                     </v-list>
                 </v-card-text>

@@ -10,8 +10,8 @@
                 <v-card class="elevation-3 rounded-xl overflow-hidden">
                     <!-- Premium Header -->
                     <div class="header-gradient text-white py-6 px-6 text-center position-relative">
-                        <h1 class="text-h4 font-weight-bold mb-2">{{ t('qr_code_generator_title') }}</h1>
-                        <p class="text-subtitle-1 opacity-80">{{ t('qr_code_generator_subtitle') }}</p>
+                        <h1 class="text-headline-large font-weight-bold mb-2">{{ t('qr_code_generator_title') }}</h1>
+                        <p class="text-title-medium opacity-80">{{ t('qr_code_generator_subtitle') }}</p>
                     </div>
 
                     <v-card-text class="pa-4 pa-md-6">
@@ -20,7 +20,7 @@
                             <v-col cols="12" md="7">
                                 <!-- Preset Mode Tabs -->
                                 <v-card variant="outlined" class="pa-4 mb-4 rounded-lg card-glow">
-                                    <v-card-title class="text-subtitle-1 font-weight-bold px-0 pt-0 d-flex align-center">
+                                    <v-card-title class="text-title-medium font-weight-bold px-0 pt-0 d-flex align-center">
                                         <v-icon color="primary" class="mr-2">mdi-form-select</v-icon>
                                         {{ t('qr_text_title') }}
                                     </v-card-title>
@@ -201,7 +201,7 @@
 
                                 <!-- Design & Colors -->
                                 <v-card variant="outlined" class="pa-4 mb-4 rounded-lg card-glow">
-                                    <v-card-title class="text-subtitle-1 font-weight-bold px-0 pt-0 d-flex align-center">
+                                    <v-card-title class="text-title-medium font-weight-bold px-0 pt-0 d-flex align-center">
                                         <v-icon color="primary" class="mr-2">mdi-palette</v-icon>
                                         {{ t('qr_design_title') }}
                                     </v-card-title>
@@ -209,7 +209,7 @@
                                     <!-- Colors Section -->
                                     <v-row class="mt-2">
                                         <v-col cols="12" sm="6">
-                                            <v-label class="text-caption font-weight-medium mb-1 d-block">{{ t('qr_color_fg') }}</v-label>
+                                            <v-label class="text-body-small font-weight-medium mb-1 d-block">{{ t('qr_color_fg') }}</v-label>
                                             <div class="d-flex align-center">
                                                 <v-menu :close-on-content-click="false" location="bottom">
                                                     <template #activator="{ props }">
@@ -237,7 +237,7 @@
                                         </v-col>
 
                                         <v-col cols="12" sm="6">
-                                            <v-label class="text-caption font-weight-medium mb-1 d-block">{{ t('qr_color_bg') }}</v-label>
+                                            <v-label class="text-body-small font-weight-medium mb-1 d-block">{{ t('qr_color_bg') }}</v-label>
                                             <div class="d-flex align-center">
                                                 <v-menu :close-on-content-click="false" location="bottom" :disabled="transparentBg">
                                                     <template #activator="{ props }">
@@ -256,59 +256,64 @@
                                                 </v-menu>
                                                 <v-text-field
                                                     v-model="backgroundColor"
-                                                    :disabled="transparentBg"
                                                     variant="outlined"
                                                     density="compact"
                                                     hide-details
                                                     maxlength="9"
+                                                    :disabled="transparentBg"
                                                     @input="debouncedGenerate"
                                                 />
                                             </div>
+                                        </v-col>
+
+                                        <v-col cols="12">
                                             <v-checkbox
                                                 v-model="transparentBg"
-                                                :label="t('qr_transparent_bg')"
+                                                :label="t('qr_color_transparent')"
                                                 density="compact"
                                                 hide-details
-                                                class="mt-1"
                                                 @update:model-value="debouncedGenerate"
                                             />
                                         </v-col>
                                     </v-row>
 
-                                    <!-- QR Configuration -->
-                                    <v-row class="mt-2">
+                                    <v-divider class="my-3" />
+
+                                    <!-- Quiet Zone and Resolution Controls -->
+                                    <v-row>
                                         <v-col cols="12" sm="6">
                                             <v-slider
                                                 v-model="margin"
                                                 :label="t('qr_margin')"
                                                 :min="0"
-                                                :max="10"
+                                                :max="8"
                                                 :step="1"
                                                 thumb-label
-                                                density="compact"
                                                 color="primary"
+                                                density="compact"
                                                 @update:model-value="debouncedGenerate"
                                             />
                                         </v-col>
+
                                         <v-col cols="12" sm="6">
                                             <v-slider
                                                 v-model="size"
-                                                :label="t('qr_size')"
+                                                :label="t('qr_resolution')"
                                                 :min="128"
                                                 :max="1024"
-                                                :step="64"
+                                                :step="32"
                                                 thumb-label
-                                                density="compact"
                                                 color="primary"
+                                                density="compact"
                                                 @update:model-value="debouncedGenerate"
                                             />
                                         </v-col>
                                     </v-row>
 
-                                    <!-- Error Correction Level -->
-                                    <v-row>
+                                    <!-- Error Correction Level Toggle -->
+                                    <v-row dense class="mt-1">
                                         <v-col cols="12">
-                                            <v-label class="text-caption font-weight-medium mb-1 d-block">
+                                            <v-label class="text-body-small font-weight-medium mb-1 d-block">
                                                 {{ t('qr_error_correction') }}
                                             </v-label>
                                             <v-btn-toggle
@@ -332,7 +337,7 @@
 
                                 <!-- Logo Overlay Settings -->
                                 <v-card variant="outlined" class="pa-4 rounded-lg card-glow">
-                                    <v-card-title class="text-subtitle-1 font-weight-bold px-0 pt-0 d-flex align-center">
+                                    <v-card-title class="text-title-medium font-weight-bold px-0 pt-0 d-flex align-center">
                                         <v-icon color="primary" class="mr-2">mdi-image-filter-center-focus</v-icon>
                                         {{ t('qr_logo_title') }}
                                     </v-card-title>
@@ -396,7 +401,7 @@
                                     class="pa-4 w-100 d-flex flex-column align-center justify-center rounded-lg card-glow mb-4"
                                     style="min-height: 420px;"
                                 >
-                                    <v-card-subtitle class="text-subtitle-1 mb-4 text-center font-weight-bold">
+                                    <v-card-subtitle class="text-title-medium mb-4 text-center font-weight-bold">
                                         {{ t('qr_preview_title') }}
                                     </v-card-subtitle>
 
@@ -474,7 +479,7 @@
                                 <!-- Recent Saved History -->
                                 <v-card v-if="qrHistory.length > 0" variant="outlined" class="pa-4 w-100 rounded-lg card-glow">
                                     <div class="d-flex justify-space-between align-center mb-2">
-                                        <span class="text-caption font-weight-bold text-medium-emphasis">{{ t('recent_qr') }}</span>
+                                        <span class="text-body-small font-weight-bold text-medium-emphasis">{{ t('recent_qr') }}</span>
                                         <v-btn size="x-small" variant="text" color="error" @click="clearQrHistory">{{ t('clear_history') }}</v-btn>
                                     </div>
                                     <v-list density="compact" class="pa-0">
@@ -483,7 +488,7 @@
                                             :key="idx"
                                             class="px-2 py-1 rounded"
                                         >
-                                            <v-list-item-title class="text-caption text-truncate" style="max-width: 180px;">
+                                            <v-list-item-title class="text-body-small text-truncate" style="max-width: 180px;">
                                                 {{ item }}
                                             </v-list-item-title>
                                             <template #append>
@@ -511,7 +516,7 @@
             v-model="snackbar.show"
             :color="snackbar.color"
             timeout="3000"
-            elevation="24"
+            elevation="5"
         >
             {{ snackbar.text }}
             <template #actions>

@@ -10,7 +10,7 @@
                     location="bottom right"
                     class="ma-4 settings-fab"
                     color="primary"
-                    elevation="6"
+                    elevation="4"
                     size="large"
                     aria-label="Settings"
                     @click="dialog = true"
@@ -22,7 +22,7 @@
             <v-card class="rounded-xl pa-2">
                 <v-card-title class="d-flex align-center pt-3 px-4">
                     <v-icon color="primary" class="mr-2">mdi-tune</v-icon>
-                    <span class="text-h6 font-weight-bold">{{ $t('settings') }}</span>
+                    <span class="text-title-large font-weight-bold">{{ $t('settings') }}</span>
                     <v-spacer />
                     <v-btn icon="mdi-close" variant="text" density="compact" @click="dialog = false" />
                 </v-card-title>
@@ -30,7 +30,7 @@
                 <v-card-text class="px-4 py-3">
                     <!-- Theme selector with colored preview dots -->
                     <div class="mb-4">
-                        <v-label class="text-caption font-weight-bold mb-2 d-block">{{ $t('theme') }}</v-label>
+                        <v-label class="text-body-small font-weight-bold mb-2 d-block">{{ $t('theme') }}</v-label>
                         <v-select
                             v-model="selectedTheme"
                             :items="themes"
@@ -42,11 +42,11 @@
                             @update:model-value="changeTheme"
                         >
                             <template #item="{ props: itemProps, item }">
-                                <v-list-item v-bind="itemProps" :title="$t(item.raw.value)">
+                                <v-list-item v-bind="itemProps" :title="$t(item.value)">
                                     <template #prepend>
                                         <div
                                             class="theme-color-dot mr-3"
-                                            :style="{ backgroundColor: getThemePreviewColor(item.raw.value) }"
+                                            :style="{ backgroundColor: getThemePreviewColor(item.value) }"
                                         />
                                     </template>
                                 </v-list-item>
@@ -55,9 +55,9 @@
                                 <div class="d-flex align-center">
                                     <div
                                         class="theme-color-dot mr-2"
-                                        :style="{ backgroundColor: getThemePreviewColor(item.raw.value) }"
+                                        :style="{ backgroundColor: getThemePreviewColor(item.value) }"
                                     />
-                                    <span>{{ $t(item.raw.value) }}</span>
+                                    <span>{{ $t(item.value) }}</span>
                                 </div>
                             </template>
                         </v-select>
@@ -65,7 +65,7 @@
 
                     <!-- Language Selector -->
                     <div class="mb-2">
-                        <v-label class="text-caption font-weight-bold mb-2 d-block">{{ $t('language') }}</v-label>
+                        <v-label class="text-body-small font-weight-bold mb-2 d-block">{{ $t('language') }}</v-label>
                         <v-select
                             v-model="language"
                             :items="localesList"
@@ -76,16 +76,16 @@
                             hide-details
                         >
                             <template #item="{ props: itemProps, item }">
-                                <v-list-item v-bind="itemProps" :title="item.raw.name">
+                                <v-list-item v-bind="itemProps" :title="item.name">
                                     <template #prepend>
-                                        <span class="text-h6 mr-3">{{ item.raw.flag }}</span>
+                                        <span class="text-title-large mr-3">{{ item.flag }}</span>
                                     </template>
                                 </v-list-item>
                             </template>
                             <template #selection="{ item }">
                                 <div class="d-flex align-center">
-                                    <span class="mr-2">{{ item.raw.flag }}</span>
-                                    <span>{{ item.raw.name }}</span>
+                                    <span class="mr-2">{{ item.flag }}</span>
+                                    <span>{{ item.name }}</span>
                                 </div>
                             </template>
                         </v-select>

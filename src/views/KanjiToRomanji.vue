@@ -4,7 +4,7 @@
         <v-row justify="center">
             <v-col cols="12" lg="11" xl="10">
                 <v-card class="elevation-3 rounded-xl overflow-hidden" :loading="isInitializing">
-                    <v-card-title class="text-h5 text-md-h4 py-6 px-6 font-weight-bold d-flex align-center">
+                    <v-card-title class="text-headline-medium text-md-headline-large py-6 px-6 font-weight-bold d-flex align-center">
                         <v-icon icon="mdi-translate" class="mr-3" color="primary" />
                         {{ t('kanji_to_romanji') }}
                     </v-card-title>
@@ -90,15 +90,15 @@
                                         class="pa-4 h-100 overflow-y-auto rounded-lg"
                                         style="min-height: 280px;"
                                     >
-                                        <div class="text-caption text-medium-emphasis mb-2 font-weight-bold">
+                                        <div class="text-body-small text-medium-emphasis mb-2 font-weight-bold">
                                             {{ t('furigana_ruby') }} Preview
                                         </div>
                                         <div
                                             v-if="outputText"
-                                            class="ruby-preview text-body-1"
+                                            class="ruby-preview text-body-large"
                                             v-html="outputText"
                                         />
-                                        <div v-else class="text-medium-emphasis text-caption">
+                                        <div v-else class="text-medium-emphasis text-body-small">
                                             {{ t('romanji_result') }}
                                         </div>
                                     </v-card>
