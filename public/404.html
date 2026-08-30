@@ -1,32 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <title>Zepia Playground</title>
-    <script type="text/javascript">
-      // Single Page Apps for GitHub Pages
-      // MIT License
-      // https://github.com/rafgraph/spa-github-pages
-      // This script takes the current url and converts the path and query
-      // string into just a query string, and then redirects the browser
-      // to the new url with only a query string and hash fragment,
-      // e.g. https://example.com/foo/bar?q=1#baz becomes https://example.com/?/foo/bar&q=1#baz
-      //
-      // If you're creating a Project Pages site, e.g. https://username.github.io/repo-name/
-      // set pathSegmentsToKeep to 1. If you're using a User/Organization site (like https://username.github.io/)
-      // or a Custom Domain, set pathSegmentsToKeep to 0.
-      var pathSegmentsToKeep = 0;
+    <head>
+        <meta charset="utf-8">
+        <title>Zepia Playground</title>
+        <script type="text/javascript">
+            // Single Page Apps for GitHub Pages
+            // MIT License
+            // https://github.com/rafgraph/spa-github-pages
+            // This script takes the current url and converts the path and query
+            // string into just a query string, and then redirects the browser
+            // to the new url with only a query string and hash fragment,
+            // e.g. https://example.com/foo/bar?q=1#baz becomes https://example.com/?/foo/bar&q=1#baz
+            //
+            // If you're creating a Project Pages site, e.g. https://username.github.io/repo-name/
+            // set pathSegmentsToKeep to 1. If you're using a User/Organization site (like https://username.github.io/)
+            // or a Custom Domain, set pathSegmentsToKeep to 0.
+            var pathSegmentsToKeep = 0;
 
-      var l = window.location;
-      l.replace(
-        l.protocol + '//' + l.host + (l.port ? ':' + l.port : '') +
-        l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') + '/?/' +
-        l.pathname.split('/').slice(1 + pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
-        (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
-        l.hash
-      );
-    </script>
-  </head>
-  <body>
-  </body>
+            var l = window.location;
+            l.replace(
+                l.protocol + '//' + l.host + (l.port ? ':' + l.port : '') +
+                l.pathname.split('/').slice(0, 1 + pathSegmentsToKeep).join('/') + '/?/' +
+                l.pathname.split('/').slice(1 + pathSegmentsToKeep).join('/').replace(/&/g, '~and~') +
+                (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+                l.hash
+            );
+        </script>
+    </head>
+    <body>
+    </body>
 </html>

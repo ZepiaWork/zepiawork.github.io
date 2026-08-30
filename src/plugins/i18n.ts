@@ -5,13 +5,13 @@ import ja from '../locales/ja.json'
 import de from '../locales/de.json'
 
 export const i18n = createI18n({
-  legacy: false,
-  locale: 'en',
-  fallbackLocale: 'en',
-  messages: {
-    en,
-    th,
-    ja,
-    de
-  }
+    legacy: false,
+    locale: 'en',
+    fallbackLocale: 'en',
+    messages: {
+        en,
+        th,
+        ja,
+        de
+    }
 })

@@ -6,32 +6,32 @@ import Components from 'unplugin-vue-components/vite'
 import { fileURLToPath, URL } from 'node:url'
 
 export default defineConfig({
-  plugins: [
-    vue({
-      template: { transformAssetUrls }
-    }),
-    vuetify({ autoImport: true }),
-    AutoImport({
-      imports: [
-        'vue',
-        'vue-router',
-        'vue-i18n'
-      ],
-      dts: 'src/auto-imports.d.ts',
-    }),
-    Components({
-      dirs: ['src/components'],
-      dts: 'src/components.d.ts',
-    }),
-  ],
-  resolve: {
-    alias: {
-      '@': fileURLToPath(new URL('./src', import.meta.url)),
-      '~': fileURLToPath(new URL('./src', import.meta.url))
+    plugins: [
+        vue({
+            template: { transformAssetUrls }
+        }),
+        vuetify({ autoImport: true }),
+        AutoImport({
+            imports: [
+                'vue',
+                'vue-router',
+                'vue-i18n'
+            ],
+            dts: 'src/auto-imports.d.ts',
+        }),
+        Components({
+            dirs: ['src/components'],
+            dts: 'src/components.d.ts',
+        }),
+    ],
+    resolve: {
+        alias: {
+            '@': fileURLToPath(new URL('./src', import.meta.url)),
+            '~': fileURLToPath(new URL('./src', import.meta.url))
+        }
+    },
+    build: {
+        outDir: 'dist',
+        emptyOutDir: true
     }
-  },
-  build: {
-    outDir: 'dist',
-    emptyOutDir: true
-  }
 })
