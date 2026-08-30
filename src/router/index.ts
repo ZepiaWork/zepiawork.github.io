@@ -51,6 +51,13 @@ const routes = [
         meta: { titleKey: 'qr_code_generator' }
     },
     {
+        path: '/privacy-policy/wattinfo',
+        alias: ['/privacy/wattinfo', '/privacy-policy', '/privacy', '/privacypolicy'],
+        name: 'privacy-policy-wattinfo',
+        component: () => import('../views/PrivacyPolicyWattInfo.vue'),
+        meta: { titleKey: 'privacy_policy_wattinfo' }
+    },
+    {
         path: '/:pathMatch(.*)*',
         redirect: '/'
     }

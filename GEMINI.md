@@ -55,6 +55,7 @@ zepiawork.github.io/
 │   │   ├── HomeView.vue             # Dashboard hub with search & category filtering
 │   │   ├── KanjiToRomanji.vue       # Kanji transliteration & Furigana ruby annotations
 │   │   ├── PercentageCalculator.vue # Multi-mode percentage calculator with visual bar
+│   │   ├── PrivacyPolicyWattInfo.vue # Standalone privacy policy for Battery & Charging (WattInfo) app
 │   │   ├── QrCodeGenerator.vue      # QR code creator with presets, styling & logo overlay
 │   │   └── ThaiIDGenerator.vue      # Thai Citizen ID generator, validator & structure guide
 │   ├── App.vue              # Main application shell
