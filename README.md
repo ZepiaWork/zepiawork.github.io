@@ -7,7 +7,7 @@
 ## 🛠️ Built With
 
 - ⚡ **[Vue 3](https://vuejs.org/)** & **[Vite](https://vitejs.dev/)** - Fast Composition API SPA
-- 🎨 **[Vuetify 3](https://vuetifyjs.com/)** - Material Design UI component library
+- 🎨 **[Vuetify 4](https://vuetifyjs.com/)** - Material Design UI component library
 - 🌐 **[Vue I18n 11](https://vue-i18n.intlify.dev/)** - Multi-language support (EN, TH, JA, DE)
 - 🔤 **[Kuroshiro](https://github.com/dodo/kuroshiro)** & **[Kuromoji](https://github.com/takuyaa/kuromoji.js)** - Japanese morphological analysis & transliteration
 - 📷 **[QRCode](https://www.npmjs.com/package/qrcode)** - High-fidelity QR code rendering with logo overlay
