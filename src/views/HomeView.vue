@@ -166,6 +166,48 @@ const menuList = [
         icon: 'mdi-qrcode',
         category: 'language_media',
     },
+    {
+        name: 'hash_verifier',
+        descKey: 'hash_verifier_desc',
+        path: '/hashverifier',
+        icon: 'mdi-shield-key-outline',
+        category: 'generators',
+    },
+    {
+        name: 'uuid_generator',
+        descKey: 'uuid_generator_desc',
+        path: '/uuidgenerator',
+        icon: 'mdi-identifier',
+        category: 'generators',
+    },
+    {
+        name: 'timestamp_converter',
+        descKey: 'timestamp_converter_desc',
+        path: '/timestampconverter',
+        icon: 'mdi-clock-time-four-outline',
+        category: 'converters',
+    },
+    {
+        name: 'css_studio',
+        descKey: 'css_studio_desc',
+        path: '/cssstudio',
+        icon: 'mdi-palette-swatch-outline',
+        category: 'generators',
+    },
+    {
+        name: 'encoder_decoder',
+        descKey: 'encoder_decoder_desc',
+        path: '/encoderdecoder',
+        icon: 'mdi-code-braces',
+        category: 'converters',
+    },
+    {
+        name: 'unit_converter',
+        descKey: 'unit_converter_desc',
+        path: '/unitconverter',
+        icon: 'mdi-scale',
+        category: 'converters',
+    },
 ]
 
 const filteredTools = computed(() => {

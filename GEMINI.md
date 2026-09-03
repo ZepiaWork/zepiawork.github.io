@@ -140,6 +140,24 @@ graph TD
 ### 8. 📱 QR Code Generator (`src/views/QrCodeGenerator.vue`)
 *   Generates styled QR codes with presets (Text, URL, Wi-Fi, vCard, Email, SMS), resolution control, quiet zone margins, error correction, center logo overlays, and export to PNG, JPEG, and SVG.
 
+### 9. 🔑 Cryptographic Hash & Checksum Verifier (`src/views/HashVerifier.vue`)
+*   Computes MD5, SHA-1, SHA-256, SHA-384, and SHA-512 hashes in real-time. Includes offline drag-and-drop file checksum calculation, HMAC generation, and instant match verification.
+
+### 10. 🆔 UUID & Secure Password Generator (`src/views/UuidGenerator.vue`)
+*   Generates bulk UUIDs (v4 & v7) with formatting options and TXT/CSV export. Includes a customizable password & Diceware memorable passphrase generator with live entropy calculation.
+
+### 11. ⏰ Unix Timestamp & Timezone Planner (`src/views/TimestampConverter.vue`)
+*   Live Unix epoch timestamp ticker with pause/resume, bidirectional Human Date to Timestamp conversion, 24-hour visual timezone overlap scrubber across major world cities, and business duration calculator.
+
+### 12. 🎨 CSS Shadow & Glassmorphism Studio (`src/views/CssStudio.vue`)
+*   Interactive visual designer for layered smooth box shadows, glassmorphism, and neumorphism with a customizable canvas preview, exportable to pure CSS and Tailwind CSS classes.
+
+### 13. 🔤 Base64, URL & JWT Inspector (`src/views/EncoderDecoder.vue`)
+*   UTF-8 safe Base64 encoder/decoder (handles emojis, Thai, and Japanese text), Image-to-DataURI converter with preview, URL query parameter table parser, and offline JWT token claims inspector.
+
+### 14. 📐 Physical Unit & Measurement Converter (`src/views/UnitConverter.vue`)
+*   Converts physical measurements across Length, Mass / Weight, Temperature, Speed, Area (including Thai land units: Rai, Ngan, Tarang Wah), and Volume, featuring a full conversion comparison table.
+
 ---
 
 ## 🎨 Global Layout & Themes

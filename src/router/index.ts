@@ -51,6 +51,42 @@ const routes = [
         meta: { titleKey: 'qr_code_generator' }
     },
     {
+        path: '/hashverifier',
+        name: 'hash-verifier',
+        component: () => import('../views/HashVerifier.vue'),
+        meta: { titleKey: 'hash_verifier' }
+    },
+    {
+        path: '/uuidgenerator',
+        name: 'uuid-generator',
+        component: () => import('../views/UuidGenerator.vue'),
+        meta: { titleKey: 'uuid_generator' }
+    },
+    {
+        path: '/timestampconverter',
+        name: 'timestamp-converter',
+        component: () => import('../views/TimestampConverter.vue'),
+        meta: { titleKey: 'timestamp_converter' }
+    },
+    {
+        path: '/cssstudio',
+        name: 'css-studio',
+        component: () => import('../views/CssStudio.vue'),
+        meta: { titleKey: 'css_studio' }
+    },
+    {
+        path: '/encoderdecoder',
+        name: 'encoder-decoder',
+        component: () => import('../views/EncoderDecoder.vue'),
+        meta: { titleKey: 'encoder_decoder' }
+    },
+    {
+        path: '/unitconverter',
+        name: 'unit-converter',
+        component: () => import('../views/UnitConverter.vue'),
+        meta: { titleKey: 'unit_converter' }
+    },
+    {
         path: '/privacy-policy/wattinfo',
         alias: ['/privacy/wattinfo', '/privacy-policy', '/privacy', '/privacypolicy'],
         name: 'privacy-policy-wattinfo',
