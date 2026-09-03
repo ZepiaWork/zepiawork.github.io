@@ -28,6 +28,10 @@
 
 ## 🚀 Getting Started
 
+### Prerequisites
+- **Node.js**: `>=24.0.0` (Node 24 LTS recommended)
+- **npm**: `>=11.0.0`
+
 ### Installation
 ```bash
 npm install
