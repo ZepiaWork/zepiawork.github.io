@@ -49,6 +49,7 @@ zepiawork.github.io/
 │   ├── router/
 │   │   └── index.ts         # Vue Router routes and dynamic title updates
 │   ├── views/               # Utility tool views
+│   │   ├── BowlingScoreboard.vue    # 10-pin bowling scoreboard calculator & live-update PNG/ZIP exporter
 │   │   ├── ByteConverter.vue        # Data unit converter (Binary IEC & Decimal SI)
 │   │   ├── CarDetailGenerator.vue   # ISO 3779 VIN & Engine generator with checksum
 │   │   ├── ExpenseOverview.vue      # Proportional visual budget manager with LocalStorage
@@ -157,6 +158,9 @@ graph TD
 
 ### 14. 📐 Physical Unit & Measurement Converter (`src/views/UnitConverter.vue`)
 *   Converts physical measurements across Length, Mass / Weight, Temperature, Speed, Area (including Thai land units: Rai, Ngan, Tarang Wah), and Volume, featuring a full conversion comparison table.
+
+### 15. 🎳 Bowling Scoreboard Calculator & Exporter (`src/views/BowlingScoreboard.vue`)
+*   Calculates official 10-pin bowling scores with live dynamic MAX computation, click-to-edit frame slots, interactive pin keypad, shorthand notation paste/copy, and LocalStorage persistence. Exports tightly cropped transparent PNG scoreboards matching the classic dark-navy template (with 6 themes, opacity & scale controls) plus throw-by-throw live-update `.zip` export.
 
 ---
 

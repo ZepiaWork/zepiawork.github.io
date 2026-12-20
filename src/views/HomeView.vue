@@ -208,6 +208,13 @@ const menuList = [
         icon: 'mdi-scale',
         category: 'converters',
     },
+    {
+        name: 'bowling_scoreboard',
+        descKey: 'bowling_scoreboard_desc',
+        path: '/bowlingscoreboard',
+        icon: 'mdi-bowling',
+        category: 'calculators',
+    },
 ]
 
 const filteredTools = computed(() => {

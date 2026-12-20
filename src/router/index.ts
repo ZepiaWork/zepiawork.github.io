@@ -87,6 +87,12 @@ const routes = [
         meta: { titleKey: 'unit_converter' }
     },
     {
+        path: '/bowlingscoreboard',
+        name: 'bowling-scoreboard',
+        component: () => import('../views/BowlingScoreboard.vue'),
+        meta: { titleKey: 'bowling_scoreboard' }
+    },
+    {
         path: '/privacy-policy/wattinfo',
         alias: ['/privacy/wattinfo', '/privacy-policy', '/privacy', '/privacypolicy'],
         name: 'privacy-policy-wattinfo',
